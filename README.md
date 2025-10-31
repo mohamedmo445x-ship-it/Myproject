@@ -1,0 +1,1 @@
+This program retrieves the ASCII codes for numbers and letters in both hexadecimal and decimal formats. It is safe to use. You need to download the .exe file, and the source code is also included for you to review.
